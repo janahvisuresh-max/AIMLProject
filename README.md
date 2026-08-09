@@ -1,1 +1,1 @@
-# AI finacial assistant using python and machine learning
+# AI finacial assistant (using python and machine learning)
